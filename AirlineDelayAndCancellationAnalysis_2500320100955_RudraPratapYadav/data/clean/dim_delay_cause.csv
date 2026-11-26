@@ -1,0 +1,7 @@
+cause_id,cause_name,cause_category
+WTH,Weather,External
+CAR,Carrier Operations,Operational
+ATC,Air Traffic Control,External
+LAC,Late Aircraft,Operational
+SEC,Security,External
+UNK,Unknown,Unknown

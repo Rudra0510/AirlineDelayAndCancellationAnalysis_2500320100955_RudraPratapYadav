@@ -1,0 +1,7 @@
+airline_id,airline_name,carrier_type,total_flights,on_time_flights,otp_pct,cancel_rate_pct,avg_arr_delay_min
+QP,Akasa Air,Low-Cost,229,152,66.38,1.75,12.26
+UK,Vistara,Full-Service,286,185,64.69,1.4,13.62
+6E,IndiGo,Low-Cost,833,532,63.87,2.28,14.0
+IX,Air India Express,Low-Cost,302,185,61.26,5.3,17.83
+AI,Air India,Full-Service,476,284,59.66,5.46,18.98
+SG,SpiceJet,Low-Cost,274,140,51.09,7.66,23.61

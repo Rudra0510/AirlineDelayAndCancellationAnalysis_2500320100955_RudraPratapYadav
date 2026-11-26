@@ -1,0 +1,7 @@
+cause_id,cause_name,cause_category,affected_flights,delayed_flights,cancelled_flights,total_delay_minutes,avg_delay_when_delayed_min
+LAC,Late Aircraft,Operational,282,267,15,11919.0,44.64
+CAR,Carrier Operations,Operational,234,205,29,8631.0,42.1
+ATC,Air Traffic Control,External,190,174,16,7966.0,45.78
+WTH,Weather,External,148,120,28,4896.0,40.8
+UNK,Unknown,Unknown,38,37,1,1539.0,41.59
+SEC,Security,External,30,29,1,1266.0,43.66

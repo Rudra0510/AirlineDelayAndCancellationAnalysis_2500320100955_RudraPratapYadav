@@ -1,0 +1,40 @@
+{
+  "total_flights": 2400,
+  "operated_flights": 2310,
+  "on_time_flights": 1478,
+  "delayed_flights": 832,
+  "cancelled_flights": 90,
+  "otp_pct": 61.58,
+  "delay_rate_operated_pct": 36.02,
+  "cancellation_rate_pct": 3.75,
+  "avg_arr_delay_min_operated": 16.28,
+  "avg_arr_delay_min_delayed_only": 43.53,
+  "total_delay_minutes": 36217.0,
+  "total_passengers": 370657,
+  "affected_passengers": 142135,
+  "best_airline_by_otp": {
+    "airline": "Akasa Air",
+    "otp_pct": 66.38
+  },
+  "worst_airline_by_otp": {
+    "airline": "SpiceJet",
+    "otp_pct": 51.09
+  },
+  "worst_month_by_delay": {
+    "month": "Jul",
+    "avg_arr_delay_min": 22.38
+  },
+  "worst_origin_region": {
+    "region": "West",
+    "avg_arr_delay_min": 17.31
+  },
+  "top_delay_cause": {
+    "cause": "Late Aircraft",
+    "affected_flights": 282
+  },
+  "worst_route_min_15_flights": {
+    "route": "BOM -> LKO",
+    "avg_arr_delay_min": 30.5,
+    "total_flights": 18
+  }
+}

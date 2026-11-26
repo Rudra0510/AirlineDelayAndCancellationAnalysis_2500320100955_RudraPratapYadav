@@ -1,0 +1,18 @@
+issue,rule_applied,rows_affected
+airlines_raw: inconsistent casing/whitespace,"Trimmed spaces and standardized airline_name, carrier_type, and hub_city casing.",4
+airlines_raw: duplicate airline_id,Removed duplicate airline_id rows keeping the first occurrence.,1
+airports_raw: inconsistent casing/whitespace,Trimmed spaces and applied Title Case to city and region.,5
+airports_raw: duplicate airport_id,Removed duplicate airport_id rows keeping the first occurrence.,1
+delay_causes_raw: inconsistent casing/whitespace,Trimmed spaces and applied Title Case to cause_name and cause_category.,3
+delay_causes_raw: duplicate cause_id,Removed duplicate cause_id rows keeping the first occurrence.,1
+flights_raw: duplicate flight_id,Removed duplicate flight_id rows keeping the first occurrence.,50
+flights_raw: inconsistent airline_id text,Trimmed whitespace and uppercased airline_id values.,20
+flights_raw: inconsistent departure_window text,Trimmed whitespace and applied Title Case to departure_window.,20
+flights_raw: non-numeric is_cancelled flags,Mapped text values (Yes/No/Y/N) in is_cancelled to integer 1/0.,20
+flights_raw: inconsistent flight_date format,Converted DD-MM-YYYY dates to ISO format YYYY-MM-DD.,30
+flights_raw: invalid scheduled_duration_min,Replaced durations outside 45-300 min with the valid route median.,15
+flights_raw: invalid arr_delay_min values,Replaced out-of-range arrival delays (<-30 or >360 min) with dep_delay_min/median.,15
+flights_raw: missing arr_delay_min (non-cancelled),Imputed missing arrival delays on operated flights using dep_delay_min/median.,25
+flights_raw: invalid negative passengers,Replaced non-positive passenger counts with the overall median passenger count.,10
+flights_raw: missing passengers,Imputed missing passenger counts with the overall median passenger count.,20
+flights_raw: missing cause_id on delayed/cancelled flights,Filled missing cause_id on delayed (>=15 min) or cancelled flights with 'UNK'.,38

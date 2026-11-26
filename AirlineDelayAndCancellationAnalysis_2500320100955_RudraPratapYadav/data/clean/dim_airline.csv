@@ -1,0 +1,7 @@
+airline_id,airline_name,carrier_type,hub_city
+6E,IndiGo,Low-Cost,Gurugram
+AI,Air India,Full-Service,Delhi
+IX,Air India Express,Low-Cost,Kochi
+QP,Akasa Air,Low-Cost,Mumbai
+SG,SpiceJet,Low-Cost,Gurugram
+UK,Vistara,Full-Service,Gurugram

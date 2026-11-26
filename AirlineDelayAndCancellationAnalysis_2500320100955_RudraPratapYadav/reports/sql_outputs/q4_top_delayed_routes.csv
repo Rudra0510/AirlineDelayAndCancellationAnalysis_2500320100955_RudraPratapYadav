@@ -1,0 +1,11 @@
+route_code,route_cities,origin_region,total_flights,delayed_flights,avg_arr_delay_min,cancel_rate_pct
+BOM -> LKO,Mumbai to Lucknow,West,18,11,30.5,0.0
+DEL -> LKO,Delhi to Lucknow,North,24,12,30.1,16.67
+DEL -> JAI,Delhi to Jaipur,North,22,11,27.2,9.09
+MAA -> CCU,Chennai to Kolkata,South,17,9,27.18,0.0
+BOM -> DEL,Mumbai to Delhi,West,77,38,25.76,3.9
+HYD -> CCU,Hyderabad to Kolkata,South,15,7,24.47,0.0
+LKO -> DEL,Lucknow to Delhi,North,19,8,23.06,10.53
+CCU -> HYD,Kolkata to Hyderabad,East,20,10,22.4,0.0
+DEL -> CCU,Delhi to Kolkata,North,36,14,21.91,11.11
+BOM -> HYD,Mumbai to Hyderabad,West,41,15,21.7,2.44

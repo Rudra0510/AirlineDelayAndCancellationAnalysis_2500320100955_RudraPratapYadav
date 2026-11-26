@@ -1,0 +1,5 @@
+departure_window,total_flights,delayed_flights,cancelled_flights,delay_rate_pct,cancel_rate_pct,avg_arr_delay_min
+Morning,719,221,28,31.98,3.89,12.34
+Afternoon,619,214,19,35.67,3.07,15.53
+Evening,674,253,24,38.92,3.56,19.97
+Night,388,144,19,39.02,4.9,18.37

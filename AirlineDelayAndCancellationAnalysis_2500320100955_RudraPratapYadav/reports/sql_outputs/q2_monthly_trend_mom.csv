@@ -1,0 +1,13 @@
+month,month_name,season,total_flights,avg_arr_delay_min,mom_delay_change_min,delay_rate_pct,cancel_rate_pct
+1,Jan,Winter,196,19.49,,41.05,3.06
+2,Feb,Winter,175,14.52,-4.97,34.94,5.14
+3,Mar,Summer,231,13.5,-1.02,32.44,2.6
+4,Apr,Summer,184,15.63,2.13,39.01,1.09
+5,May,Summer,206,14.18,-1.45,32.16,3.4
+6,Jun,Monsoon,180,13.39,-0.79,28.98,2.22
+7,Jul,Monsoon,216,22.38,8.99,45.59,5.56
+8,Aug,Monsoon,209,18.68,-3.7,39.2,4.78
+9,Sep,Monsoon,180,15.27,-3.41,33.92,5.0
+10,Oct,Post-Monsoon,229,14.58,-0.69,32.13,3.49
+11,Nov,Post-Monsoon,199,14.55,-0.03,32.29,3.52
+12,Dec,Winter,195,19.05,4.5,40.54,5.13

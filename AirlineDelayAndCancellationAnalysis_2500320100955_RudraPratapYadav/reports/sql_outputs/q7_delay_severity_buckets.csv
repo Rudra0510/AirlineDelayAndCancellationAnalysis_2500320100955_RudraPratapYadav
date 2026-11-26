@@ -1,0 +1,6 @@
+severity_tier,flight_count,pct_of_flights,total_passengers,avg_arr_delay_min
+On-Time (<15m),1478,61.58,228522,0.94
+Minor Delay (15-44m),446,18.58,68954,28.47
+Moderate Delay (45-89m),376,15.67,57271,60.08
+Severe Delay (90+m),10,0.42,1584,92.8
+Cancelled,90,3.75,14326,
